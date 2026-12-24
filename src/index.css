@@ -887,6 +887,94 @@ h3 {
   margin-top: 20px;
 }
 
+.save-note {
+  margin: 12px 0 0;
+}
+
+.header-saved {
+  margin-top: 12px;
+}
+
+.order-list {
+  margin-top: 18px;
+}
+
+.order-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.order-list-header p {
+  margin: 4px 0 0;
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.order-table th,
+.order-table td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid #ececf2;
+}
+
+.order-table th:nth-child(2),
+.order-table td:nth-child(2),
+.order-table th:nth-child(3),
+.order-table td:nth-child(3),
+.order-table tfoot td {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.order-table tfoot th,
+.order-table tfoot td {
+  border-bottom: 0;
+  font-weight: 700;
+  padding-top: 14px;
+}
+
+.saved-sessions {
+  max-width: 760px;
+  margin: 18px auto 0;
+}
+
+.saved-session-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: grid;
+  gap: 10px;
+}
+
+.saved-session {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #faf7f2;
+}
+
+.saved-session div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.saved-session-actions {
+  display: flex;
+  gap: 8px;
+}
+
 @media (max-width: 860px) {
   .shop-layout {
     grid-template-columns: minmax(0, 1fr);
