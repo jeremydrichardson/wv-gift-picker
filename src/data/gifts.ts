@@ -1,5 +1,5 @@
 // Gifts and "starting at" prices from the World Vision 2026 Gift Catalog
-// (https://donate.worldvision.org/giftcatalog), captured November 2026.
+// (https://donate.worldvision.org/giftcatalog), checked December 2026.
 
 export type CategoryId =
   | 'animals'
@@ -498,7 +498,7 @@ export const GIFTS: Gift[] = [
     "name": "Disaster Relief Fund",
     "price": 50,
     "emoji": "🆘",
-    "image": "https://wvusstatic.com/donate/uploads/2023/03/13090324/W005-0506-001-1.jpg",
+    "image": "https://wvusstatic.com/donate/uploads/2023/03/31125505/W260-0520-011.jpg",
     "url": "https://donate.worldvision.org/give/disaster-relief-fund-1",
     "categories": [
       "disaster-relief"
@@ -543,8 +543,8 @@ export const GIFTS: Gift[] = [
     "name": "Hunger Relief Fund",
     "price": 100,
     "emoji": "🍚",
-    "image": "https://wvusstatic.com/donate/uploads/2017/08/19104205/D232-0611-136.jpg",
-    "url": "https://donate.worldvision.org/give/hunger-relief-fund",
+    "image": "https://wvusstatic.com/donate/uploads/2017/08/17173150/hunger-relief.jpg",
+    "url": "https://donate.worldvision.org/give/hunger-relief-fund-2",
     "categories": [
       "disaster-relief",
       "hunger-relief"

@@ -86,7 +86,7 @@ export function Summary({ kids, dispatch }: Props) {
         <a href="https://donate.worldvision.org/giftcatalog" target="_blank" rel="noreferrer">
           full Gift Catalog
         </a>
-        . Order by December 9 for delivery by Christmas.
+        .
       </p>
     </section>
   );
