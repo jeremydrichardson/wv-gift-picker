@@ -10,8 +10,8 @@ A web game for families. Each kid gets a budget and takes a turn dragging real g
 - When everyone's done, a summary shows each kid's picks with links to the real gift pages so you can donate.
 - Progress is saved in the browser (localStorage), so a refresh doesn't lose anyone's basket.
 
-Gift names, photos and "starting at" prices were taken from World Vision's 2026 catalog in
-November 2026 (`src/data/gifts.ts`).
+Gift names, photos and "starting at" prices were checked against World Vision's 2026 catalog
+in December 2026 (`src/data/gifts.ts`).
 
 ## Development
 
